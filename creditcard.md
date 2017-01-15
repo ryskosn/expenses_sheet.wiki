@@ -10,7 +10,7 @@
 
 ### 利用方法
 #### expenses シートからカード払いのデータを集計して creditcard シートに入力する
-[![https://gyazo.com/5ca84fa55f8e877a5a61e05674d99af6](https://i.gyazo.com/5ca84fa55f8e877a5a61e05674d99af6.png)](https://gyazo.com/5ca84fa55f8e877a5a61e05674d99af6)
+[![https://gyazo.com/dfc0c2b83a26599fb1804bf8044f374a](https://i.gyazo.com/dfc0c2b83a26599fb1804bf8044f374a.png)](https://gyazo.com/dfc0c2b83a26599fb1804bf8044f374a)
 - メニューのこちらをクリックする。
 - 既に creditcard シートに入力されているデータがある場合は重複して書き込むことはない。
 - データをすべて書き込んだあと、creditcard シートのデータ全体を締め日でソートする（降順）。
